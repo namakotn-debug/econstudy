@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECONSTUDY | Macroeconomics</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#home" class="logo">ECO<span>STUDY</span></a>
+
+        <nav id="navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#notes">Study Notes</a>
+            <a href="#formulas">Formulas</a>
+            <a href="#quiz">Practice Quiz</a>
+        </nav>
+
+        <button id="themeButton" class="theme-button">Dark Mode</button>
+        <button id="menuButton" class="menu-button">☰</button>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="small-title">INTRODUCTION TO ECONOMICS | CHAPTER SIX</p>
+
+            <h1>Fundamental Concepts of <span>Macroeconomics</span></h1>
+
+            <p>
+                Learn the important concepts of macroeconomics,
+                understand national income, inflation, unemployment,
+                business cycles and economic policies.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#notes" class="primary-button">Start Learning →</a>
+                <a href="#quiz" class="secondary-button">Take a Quiz</a>
+            </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="card-icon">📊</div>
+            <h2>Macroeconomics</h2>
+            <p>Understanding the economy as a whole.</p>
+            <div class="statistics">
+                <div><strong>10+</strong><small>Topics</small></div>
+                <div><strong>15</strong><small>Questions</small></div>
+                <div><strong>10</strong><small>Formulas</small></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about" id="about">
+        <p class="section-label">INTRODUCTION</p>
+        <h2>What is Macroeconomics?</h2>
+        <p class="about-text">
+            Macroeconomics is the branch of economics that studies
+            the behaviour and performance of an economy as a whole.
+            It focuses on national output, economic growth,
+            employment, inflation, income distribution and
+            international trade.
+        </p>
+    </section>
+
+    <section class="section" id="notes">
+        <p class="section-label">LEARNING MATERIAL</p>
+        <h2>Chapter Six Study Notes</h2>
+        <p class="section-description">
+            Select a topic to read its explanation.
+        </p>
+
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Search topics..."
+        >
+
+        <div class="notes-layout">
+            <div class="topic-list" id="topicList"></div>
+            <div class="note-content" id="noteContent">
+                Select a topic to begin learning.
+            </div>
+        </div>
+    </section>
+
+    <section class="section formula-section" id="formulas">
+        <p class="section-label">QUICK REVISION</p>
+        <h2>Important Macroeconomic Formulas</h2>
+        <div class="formula-list" id="formulaList"></div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+        <p class="section-label">TEST YOUR KNOWLEDGE</p>
+        <h2>Practice Examination</h2>
+
+        <div class="quiz-card">
+            <div class="quiz-information">
+                <span id="questionNumber">Question 1</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div class="progress-background">
+                <div id="progress"></div>
+            </div>
+
+            <h3 id="questionText">Question will appear here.</h3>
+
+            <div id="answerOptions"></div>
+
+            <p id="feedback"></p>
+
+            <button id="nextButton" class="primary-button" disabled>
+                Next Question →
+            </button>
+
+            <button id="restartButton" class="secondary-button">
+                Restart Quiz
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        <h2>ECON<span>STUDY</span></h2>
+        <p>Introduction to Economics | Chapter Six</p>
+        <p>Fundamental Concepts of Macroeconomics</p>
+        <small>Educational website created with HTML, CSS and JavaScript.</small>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>

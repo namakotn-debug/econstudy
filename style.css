@@ -1,0 +1,529 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #1b2b40;
+    line-height: 1.7;
+}
+
+.header {
+    background: white;
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #00000010;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #142b45;
+}
+
+.logo span,
+footer span {
+    color: #159b8d;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #43556a;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #159b8d;
+}
+
+.theme-button,
+.menu-button {
+    border: 1px solid #dce4ec;
+    background: white;
+    padding: 9px 13px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.menu-button {
+    display: none;
+}
+
+.hero {
+    min-height: 540px;
+    background: linear-gradient(120deg, #10243b, #18506b);
+    padding: 90px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.small-title,
+.section-label {
+    color: #159b8d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 49px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #63d7c5;
+}
+
+.hero-content > p:not(.small-title) {
+    color: #d3e0e9;
+    font-size: 16px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.primary-button {
+    background: #159b8d;
+    color: white;
+}
+
+.primary-button:hover {
+    background: #117b71;
+}
+
+.secondary-button {
+    background: transparent;
+    color: #17364e;
+    border: 1px solid #aab9c6;
+}
+
+.hero .secondary-button {
+    color: white;
+}
+
+.hero-card {
+    background: white;
+    color: #1b2b40;
+    padding: 30px;
+    border-radius: 15px;
+    width: 290px;
+    box-shadow: 0 20px 45px #00000030;
+}
+
+.card-icon {
+    font-size: 42px;
+}
+
+.hero-card h2 {
+    margin: 10px 0;
+}
+
+.hero-card p {
+    color: #657589;
+    font-size: 14px;
+}
+
+.statistics {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    border-top: 1px solid #e5ebf0;
+    padding-top: 18px;
+}
+
+.statistics div {
+    display: flex;
+    flex-direction: column;
+}
+
+.statistics strong {
+    color: #159b8d;
+    font-size: 21px;
+}
+
+.statistics small {
+    color: #6b7b8d;
+}
+
+.section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 75px 25px;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.about-text,
+.section-description {
+    color: #657589;
+    max-width: 800px;
+}
+
+#searchInput {
+    width: 100%;
+    max-width: 400px;
+    padding: 13px;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    margin: 25px 0;
+    font-size: 14px;
+}
+
+.notes-layout {
+    display: grid;
+    grid-template-columns: 270px 1fr;
+    gap: 20px;
+}
+
+.topic-list,
+.note-content {
+    background: white;
+    border: 1px solid #e0e7ee;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.topic-button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 12px;
+    margin-bottom: 5px;
+    border: none;
+    background: transparent;
+    color: #46596e;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.topic-button:hover,
+.topic-button.active {
+    background: #e9f6f3;
+    color: #13877d;
+}
+
+.note-content {
+    min-height: 300px;
+}
+
+.note-content h3 {
+    font-size: 24px;
+    color: #17364e;
+    margin-bottom: 15px;
+}
+
+.note-content h4 {
+    color: #159b8d;
+    margin: 20px 0 8px;
+}
+
+.note-content p,
+.note-content li {
+    color: #536579;
+    margin-bottom: 10px;
+}
+
+.note-content ul {
+    padding-left: 22px;
+}
+
+.definition {
+    background: #edf8f6;
+    padding: 15px;
+    border-left: 4px solid #159b8d;
+    margin: 15px 0;
+}
+
+.formula-section {
+    background: #eaf1f6;
+    max-width: 100%;
+    padding-left: max(calc((100% - 1100px) / 2), 25px);
+    padding-right: max(calc((100% - 1100px) / 2), 25px);
+}
+
+.formula-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.formula-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #dfe7ee;
+}
+
+.formula-card h3 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.formula-card code {
+    display: block;
+    background: #edf8f6;
+    padding: 12px;
+    color: #117d73;
+    white-space: normal;
+}
+
+.formula-card p {
+    color: #68798a;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.quiz-card {
+    background: white;
+    border: 1px solid #e0e7ee;
+    border-radius: 12px;
+    padding: 30px;
+    max-width: 750px;
+    margin-top: 25px;
+}
+
+.quiz-information {
+    display: flex;
+    justify-content: space-between;
+    color: #68798a;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.progress-background {
+    height: 7px;
+    background: #e8edf2;
+    border-radius: 10px;
+    margin: 15px 0 25px;
+}
+
+#progress {
+    height: 100%;
+    width: 0;
+    background: #159b8d;
+    border-radius: 10px;
+}
+
+.quiz-card h3 {
+    margin-bottom: 20px;
+}
+
+.answer-option {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #dce4ec;
+    border-radius: 7px;
+    background: white;
+    text-align: left;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.answer-option:hover {
+    border-color: #159b8d;
+}
+
+.answer-option.correct {
+    background: #e4f7ec;
+    border-color: #2b9b64;
+}
+
+.answer-option.wrong {
+    background: #ffeded;
+    border-color: #d65e5e;
+}
+
+#feedback {
+    margin: 15px 0;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+footer {
+    background: #10243b;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #c3d0dc;
+    font-size: 14px;
+}
+
+footer small {
+    display: block;
+    margin-top: 15px;
+    color: #91a6b7;
+}
+
+/* DARK MODE */
+
+body.dark {
+    background: #101c29;
+    color: #e5edf5;
+}
+
+body.dark .header,
+body.dark .topic-list,
+body.dark .note-content,
+body.dark .quiz-card,
+body.dark .formula-card {
+    background: #1b2c3e;
+    color: #e5edf5;
+    border-color: #31475b;
+}
+
+body.dark .section h2,
+body.dark .note-content h3 {
+    color: #e5edf5;
+}
+
+body.dark .note-content p,
+body.dark .note-content li {
+    color: #bdcad6;
+}
+
+body.dark .formula-section {
+    background: #142536;
+}
+
+body.dark .formula-card code,
+body.dark .definition {
+    background: #203d49;
+    color: #8de0d4;
+}
+
+body.dark .answer-option {
+    background: #1b2c3e;
+    color: white;
+    border-color: #31475b;
+}
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .notes-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .formula-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .theme-button {
+        font-size: 11px;
+        padding: 7px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-card {
+        width: 100%;
+    }
+
+    .formula-list {
+        grid-template-columns: 1fr;
+    }
+
+    .section h2 {
+        font-size: 27px;
+    }
+
+    .quiz-card {
+        padding: 20px;
+    }
+}
